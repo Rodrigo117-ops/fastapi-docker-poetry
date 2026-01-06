@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "fastapi-docker-poetry"
+version = "0.1.0"
+description = "FastAPI app running in Docker with Poetry"
+authors = ["Seu Nome <seu@email.com>"]
+readme = "README.md"
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.115.0"
+uvicorn = { extras = ["standard"], version = "^0.30.0" }
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
